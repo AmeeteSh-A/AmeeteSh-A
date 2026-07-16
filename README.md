@@ -15,8 +15,11 @@ Reach out @<br>
 
 <br/><br/>
 
-<!-- GitHub Stats -->
-<img src="https://kgnio-profile-card.vercel.app/api/card?user=AmeeteSh-A&theme=cyber-city" alt="GitHub Profile Stats" />
+<!-- GitHub Stats (All-Time Commits) -->
+<img
+  src="https://github-readme-stats.vercel.app/api?username=AmeeteSh-A&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12"
+  alt="GitHub Stats"
+/>
 
 <br/><br/>
 
