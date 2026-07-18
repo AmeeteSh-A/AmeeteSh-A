@@ -12,7 +12,7 @@ Reach out @<br>
 <a href="https://www.linkedin.com/in/ameetesh">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://portfolio-ameeteshawadh-gmailcoms-projects.vercel.app">
+<a href="https://portfolio-jet-iota-17.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-1E1E1E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <br/><br/>
