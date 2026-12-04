@@ -22,8 +22,3 @@ Reach out @<br>
 <br/><br/>
 <b>Current Work</b><br>
 👇🏼👇🏼
-
-</div>
-<p align="center">
-  <img src="./assets/leaves.svg" width="100%" alt="falling leaves" />
-</p>
