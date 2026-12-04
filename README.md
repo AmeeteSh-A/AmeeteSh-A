@@ -16,6 +16,10 @@ Reach out @<br>
   <img src="https://img.shields.io/badge/Portfolio-1E1E1E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <br/><br/>
+<a href="./PROJECTS.md">
+  <b>Explore the Repository Index ↗</b>
+</a>
+<br/><br/>
 <b>Current Work</b><br>
 👇🏼👇🏼
 
