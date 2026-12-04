@@ -24,3 +24,6 @@ Reach out @<br>
 👇🏼👇🏼
 
 </div>
+<p align="center">
+  <img src="./assets/leaves.svg" width="100%" alt="falling leaves" />
+</p>
