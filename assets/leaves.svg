@@ -1,0 +1,134 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="220" fill="transparent"/>
+
+  <defs>
+    <g id="leaf1">
+      <path d="M0 0 C8 -10 18 -10 24 0 C18 10 8 10 0 0Z" fill="#C97A3D"/>
+      <path d="M12 -8 L12 10" stroke="#8A4F2A" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+
+    <g id="leaf2">
+      <path d="M0 0 C7 -9 15 -9 20 0 C15 9 7 9 0 0Z" fill="#B85C38"/>
+      <path d="M10 -7 L10 8" stroke="#7A3E22" stroke-width="1.1" stroke-linecap="round"/>
+    </g>
+
+    <g id="leaf3">
+      <path d="M0 0 C9 -11 20 -11 28 0 C20 11 9 11 0 0Z" fill="#D5A253"/>
+      <path d="M14 -9 L14 11" stroke="#8D6A2D" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Leaf 1 -->
+  <g opacity="0.8">
+    <use href="#leaf1" transform="translate(100,-20) rotate(10)">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="100,-20; 140,60; 80,130; 130,240"
+        dur="9s"
+        repeatCount="indefinite"/>
+      <animateTransform
+        attributeName="transform"
+        additive="sum"
+        type="rotate"
+        values="0; 120; 260; 360"
+        dur="9s"
+        repeatCount="indefinite"/>
+    </use>
+  </g>
+
+  <!-- Leaf 2 -->
+  <g opacity="0.65">
+    <use href="#leaf2" transform="translate(280,-30) rotate(-15)">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="280,-30; 240,50; 310,120; 260,240"
+        dur="11s"
+        repeatCount="indefinite"/>
+      <animateTransform
+        attributeName="transform"
+        additive="sum"
+        type="rotate"
+        values="0; -90; 80; 220"
+        dur="11s"
+        repeatCount="indefinite"/>
+    </use>
+  </g>
+
+  <!-- Leaf 3 -->
+  <g opacity="0.75">
+    <use href="#leaf3" transform="translate(470,-25) rotate(5)">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="470,-25; 520,70; 450,150; 500,240"
+        dur="10s"
+        repeatCount="indefinite"/>
+      <animateTransform
+        attributeName="transform"
+        additive="sum"
+        type="rotate"
+        values="0; 100; 220; 340"
+        dur="10s"
+        repeatCount="indefinite"/>
+    </use>
+  </g>
+
+  <!-- Leaf 4 -->
+  <g opacity="0.7">
+    <use href="#leaf1" transform="translate(700,-18) rotate(20)">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="700,-18; 660,65; 730,140; 690,240"
+        dur="12s"
+        repeatCount="indefinite"/>
+      <animateTransform
+        attributeName="transform"
+        additive="sum"
+        type="rotate"
+        values="0; 140; 240; 400"
+        dur="12s"
+        repeatCount="indefinite"/>
+    </use>
+  </g>
+
+  <!-- Leaf 5 -->
+  <g opacity="0.8">
+    <use href="#leaf2" transform="translate(920,-28) rotate(-8)">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="920,-28; 970,55; 890,140; 940,240"
+        dur="9.5s"
+        repeatCount="indefinite"/>
+      <animateTransform
+        attributeName="transform"
+        additive="sum"
+        type="rotate"
+        values="0; -110; 70; 260"
+        dur="9.5s"
+        repeatCount="indefinite"/>
+    </use>
+  </g>
+
+  <!-- Leaf 6 -->
+  <g opacity="0.6">
+    <use href="#leaf3" transform="translate(1080,-24) rotate(12)">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="1080,-24; 1040,70; 1110,150; 1060,240"
+        dur="13s"
+        repeatCount="indefinite"/>
+      <animateTransform
+        attributeName="transform"
+        additive="sum"
+        type="rotate"
+        values="0; 90; 210; 350"
+        dur="13s"
+        repeatCount="indefinite"/>
+    </use>
+  </g>
+</svg>
